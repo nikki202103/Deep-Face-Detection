@@ -13,5 +13,5 @@ This project detects human faces in images or videos and draws bounding boxes ar
 
 ---
 
-## 📂 Project Structure
+
 
